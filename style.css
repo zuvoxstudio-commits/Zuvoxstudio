@@ -278,7 +278,8 @@ button {
   position: relative;
 }
 
-.image-box {
+.image-box img,
+.image-box video {
   padding: 14px;
 
   border-radius: 24px;
