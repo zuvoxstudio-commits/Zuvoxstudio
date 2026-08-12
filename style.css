@@ -1404,3 +1404,8 @@ body > * {
   position: relative;
   z-index: 1;
 }
+.image-box video {
+  max-height: 520px;
+  width: 100%;
+  object-fit: cover;
+}
